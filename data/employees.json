@@ -1,0 +1,152 @@
+[
+    {
+        "ID": "EMP001",
+        "İsim": "Ahmet Yılmaz",
+        "Rol": "Tech Lead",
+        "Departman": "Engineering",
+        "Yetenekler (Skill Set)": "System Architecture, Python, Go, Team Management",
+        "Aktif Görev": 2,
+        "Son Tamamlanan Görev": "Mikroservis mimarisi geçişi",
+        "Başarı Oranı": 0.95
+    },
+    {
+        "ID": "EMP002",
+        "İsim": "Zeynep Kaya",
+        "Rol": "Senior AI Engineer",
+        "Departman": "Data & AI",
+        "Yetenekler (Skill Set)": "Deep Learning, LangChain, LLM Fine-tuning, Python",
+        "Aktif Görev": 4,
+        "Son Tamamlanan Görev": "Duygu analizi modeli entegrasyonu",
+        "Başarı Oranı": 0.92
+    },
+    {
+        "ID": "EMP003",
+        "İsim": "Caner Demir",
+        "Rol": "Backend Developer",
+        "Departman": "Engineering",
+        "Yetenekler (Skill Set)": "Node.js, PostgreSQL, FastAPI, Docker",
+        "Aktif Görev": 5,
+        "Son Tamamlanan Görev": "Kullanıcı yetkilendirme API'si",
+        "Başarı Oranı": 0.88
+    },
+    {
+        "ID": "EMP004",
+        "İsim": "Elif Şahin",
+        "Rol": "Frontend Developer",
+        "Departman": "Engineering",
+        "Yetenekler (Skill Set)": "React, TypeScript, Redux, UI/UX Implementation",
+        "Aktif Görev": 3,
+        "Son Tamamlanan Görev": "Admin paneli arayüzü",
+        "Başarı Oranı": 0.9
+    },
+    {
+        "ID": "EMP005",
+        "İsim": "Burak Tekin",
+        "Rol": "DevOps Engineer",
+        "Departman": "Infrastructure",
+        "Yetenekler (Skill Set)": "Kubernetes, AWS, CI/CD pipelines, Terraform",
+        "Aktif Görev": 6,
+        "Son Tamamlanan Görev": "Sunucu maliyet optimizasyonu",
+        "Başarı Oranı": 0.85
+    },
+    {
+        "ID": "EMP006",
+        "İsim": "Selin Aydın",
+        "Rol": "Product Manager",
+        "Departman": "Product",
+        "Yetenekler (Skill Set)": "Agile, Roadmap Planning, User Research, Jira",
+        "Aktif Görev": 3,
+        "Son Tamamlanan Görev": "Q2 Hedefleri belirleme",
+        "Başarı Oranı": 0.94
+    },
+    {
+        "ID": "EMP007",
+        "İsim": "Murat Çelik",
+        "Rol": "QA Automation Eng.",
+        "Departman": "Engineering",
+        "Yetenekler (Skill Set)": "Selenium, Cypress, Python, Test Planning",
+        "Aktif Görev": 4,
+        "Son Tamamlanan Görev": "E-ticaret sepet testleri",
+        "Başarı Oranı": 0.89
+    },
+    {
+        "ID": "EMP008",
+        "İsim": "Aylin Arslan",
+        "Rol": "UX/UI Designer",
+        "Departman": "Design",
+        "Yetenekler (Skill Set)": "Figma, Prototyping, User Interviews, Wireframing",
+        "Aktif Görev": 2,
+        "Son Tamamlanan Görev": "Mobil uygulama tasarımı",
+        "Başarı Oranı": 0.96
+    },
+    {
+        "ID": "EMP009",
+        "İsim": "Kemal Yıldız",
+        "Rol": "Data Engineer",
+        "Departman": "Data & AI",
+        "Yetenekler (Skill Set)": "Apache Kafka, Spark, SQL, ETL Pipelines",
+        "Aktif Görev": 3,
+        "Son Tamamlanan Görev": "Gerçek zamanlı veri akışı",
+        "Başarı Oranı": 0.91
+    },
+    {
+        "ID": "EMP010",
+        "İsim": "Deniz Öztürk",
+        "Rol": "Security Specialist",
+        "Departman": "Infrastructure",
+        "Yetenekler (Skill Set)": "Penetration Testing, Network Monitoring, Cryptography",
+        "Aktif Görev": 2,
+        "Son Tamamlanan Görev": "Ağ güvenliği denetimi",
+        "Başarı Oranı": 0.98
+    },
+    {
+        "ID": "EMP011",
+        "İsim": "Hakan Koç",
+        "Rol": "Junior Backend Dev.",
+        "Departman": "Engineering",
+        "Yetenekler (Skill Set)": "Python, Django, REST APIs",
+        "Aktif Görev": 1,
+        "Son Tamamlanan Görev": "Hata loglama servisi",
+        "Başarı Oranı": 0.8
+    },
+    {
+        "ID": "EMP012",
+        "İsim": "Cansu Erdem",
+        "Rol": "Scrum Master",
+        "Departman": "Product",
+        "Yetenekler (Skill Set)": "Sprint Planning, Facilitation, Conflict Resolution",
+        "Aktif Görev": 2,
+        "Son Tamamlanan Görev": "Retro toplantısı organizasyonu",
+        "Başarı Oranı": 0.93
+    },
+    {
+        "ID": "EMP013",
+        "İsim": "Tolga Polat",
+        "Rol": "Mobile Developer",
+        "Departman": "Engineering",
+        "Yetenekler (Skill Set)": "Flutter, Dart, Firebase, iOS/Android",
+        "Aktif Görev": 4,
+        "Son Tamamlanan Görev": "Push bildirim entegrasyonu",
+        "Başarı Oranı": 0.87
+    },
+    {
+        "ID": "EMP014",
+        "İsim": "Büşra Yavuz",
+        "Rol": "AI Researcher",
+        "Departman": "Data & AI",
+        "Yetenekler (Skill Set)": "Computer Vision, CNN, PyTorch, Model Evaluation",
+        "Aktif Görev": 2,
+        "Son Tamamlanan Görev": "Yüz tanıma modeli eğitimi",
+        "Başarı Oranı": 0.9
+    },
+    {
+        "ID": "EMP015",
+        "İsim": "Ozan Kılıç",
+        "Rol": "Database Admin.",
+        "Departman": "Infrastructure",
+        "Yetenekler (Skill Set)": "MySQL, MongoDB, Database Optimization, Backup",
+        "Aktif Görev": 3,
+        "Son Tamamlanan Görev": "Veritabanı indeksleme",
+        "Başarı Oranı": 0.95
+    }
+]
