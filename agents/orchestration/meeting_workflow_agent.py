@@ -45,6 +45,12 @@ from agents.decision.matching_agent import (
 from agents.nlp.decision_normalization_agent import (
     DecisionNormalizationAgent
 )
+from agents.nlp.deadline_resolver_agent import (
+    DeadlineResolverAgent
+)
+from agents.nlp.source_grounding_agent import (
+    SourceGroundingAgent
+)
 class MeetingWorkflowAgent:
 
     def __init__(self):
@@ -94,6 +100,12 @@ class MeetingWorkflowAgent:
         )
         self.decision_normalization_agent = (
             DecisionNormalizationAgent()
+        )
+        self.deadline_resolver_agent = (
+            DeadlineResolverAgent()
+        )
+        self.source_grounding_agent = (
+            SourceGroundingAgent()
         )
     def run(self, state):
 
@@ -209,7 +221,21 @@ class MeetingWorkflowAgent:
             print(e)
 
             raise
+        # -------------------------
+        # SOURCE GROUNDING
+        # -------------------------
 
+        print("\n[WORKFLOW]")
+        print("SourceGroundingAgent")
+
+        state = (
+            self.source_grounding_agent
+            .run(state)
+        )
+
+        print(
+            "\nSOURCE GROUNDING SUCCESS"
+        )
         # -------------------------
         # VALIDATION
         # -------------------------
@@ -238,7 +264,21 @@ class MeetingWorkflowAgent:
             print(e)
 
             raise
+        # -------------------------
+        # DEADLINE RESOLUTION
+        # -------------------------
 
+        print("\n[WORKFLOW]")
+        print("DeadlineResolverAgent")
+
+        state = (
+            self.deadline_resolver_agent
+            .run(state)
+        )
+
+        print(
+            "\nDEADLINE RESOLUTION SUCCESS"
+        )
         # -------------------------
         # INTENT ANALYSIS
         # -------------------------
